@@ -65,7 +65,7 @@ def analiza(df):
     odbicie = None
     if dolek <= szczyt * 0.93 and cena >= dolek * 1.03:
         potw = [cena > sma20.iloc[-1], wol >= 1.2, hist.iloc[-1] > hist.iloc[-2]]
-        odbicie = sum(potw)
+        odbicie = int(sum(bool(x) for x in potw))
         opis.append("Wykryto odbicie od dołka. Potwierdzenia (cena nad średnią 20, wolumen ≥ 1,2× normy, poprawa MACD): "
                     f"{odbicie} z 3. " + ("Odbicie wygląda na wiarygodne." if odbicie >= 2 else "Odbicie wygląda słabo i może być pułapką."))
     opis.append(f"Wolumen: {wol:.1f}× średniej z 20 sesji." if wol else "Brak danych o wolumenie.")
@@ -88,5 +88,5 @@ from concurrent.futures import ThreadPoolExecutor
 with ThreadPoolExecutor(max_workers=8) as pula:
     wyniki = list(pula.map(licz, list(csv.DictReader(open("spolki.csv", encoding="utf-8")))))
 json.dump(dict(aktualizacja=datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), spolki=wyniki),
-          open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o))
 print(sum("blad" in r for r in wyniki), "spółek bez danych z", len(wyniki))
