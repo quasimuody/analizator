@@ -1,148 +1,148 @@
-nazwa,symbol,sprawdz
-PGE,pge.pl,
-Diagnostyka,dia.pl,
-Nanogroup,nng.pl,
-KGHM,kgh.pl,
-Celon Pharma,cln.pl,
-Grodno,grn.pl,
-Wielton,wie.pl,
-Grupa Azoty,att.pl,
-Orlen,pkn.pl,
-Spyrosoft,spr.pl,
-Dino,dnp.pl,
-Proacta,pac.pl,
-Kombinat Konopny,kmb.pl,
-Datawalk,dat.pl,
-Wasko,was.pl,
-Mabion,mab.pl,
-Newag,nwg.pl,
-Tauron,tpe.pl,
-Selvita,slv.pl,
-InPost,inpt.nl,
-Columbus,clc.pl,
-Zremb Chojnice,zre.pl,
-Bumech,bmc.pl,
-Answear,ans.pl,
-Synthaverse,sve.pl,
-CD Projekt,cdr.pl,
-Lubawa,lbw.pl,
-Milisystem,mlm.pl,
-Creotech,cre.pl,
-Cyfrowy Polsat,cps.pl,
-Creotech Quantum,crq.pl,
-Syn2bio,s2b.pl,
-Atende,ate.pl,
-Mostostal Zabrze,mzb.pl,
-Voxel,vox.pl,
-Synektik,snt.pl,
-Big Cheese Studio,bcs.pl,
-Toya,toy.pl,
-Scanway,scw.pl,
-Niewiadów Polska Grupa Militarna,gns.pl,
-LPP,lpp.pl,
-Torpol,tor.pl,
-XTPL,xtp.pl,
-Text,txt.pl,?
-Budimex,bdx.pl,
-Modivo,mdv.pl,
-MultiQure,pur.pl,
-Archicom,arh.pl,
-Allegro,ale.pl,
-Pepco,pco.pl,
-AB,abe.pl,
-Excellence,exc.pl,
-Cognor,cgn.pl,
-Cyber_Folks,cbf.pl,
-GPW,gpw.pl,
-Rainbow,rbw.pl,
-Asseco,acp.pl,
-Amica,amc.pl,
-Benefit Systems,bft.pl,
-Mostostal Warszawa,pxm.pl,
-Mirbud,mrb.pl,
-PZU,pzu.pl,
-NTT System,ntt.pl,
-XTB,xtb.pl,
-One More Level,oml.pl,
-Asbis,asb.pl,
-Digital Network,dig.pl,
-Rheinmetall,rhm.de,
-Avio,avio.it,
-Airbus,air.fr,
-Saab,saabb.se,
-EPAM Systems,epam.us,
-Nebius,nbis.us,
-908 Devices,mass.us,
-Knightscope,kscp.us,
-Innodata,inod.us,
-Nvidia,nvda.us,
-iBio,ibio.us,
-ALX Oncology,alxo.us,
-Biomea Fusion,bmea.us,
-Bridger Aerospace,baer.us,
-Certara,cert.us,
-Moderna,mrna.us,
-Accenture,acn.us,
-Take-Two Interactive,ttwo.us,
-SharpLink,sbet.us,
-Tron,srm.us,
-Amazon,amzn.us,
-Apple,aapl.us,
-Meta,meta.us,
-Alphabet,googl.us,
-Alibaba,baba.us,
-Intel,intc.us,
-Microsoft,msft.us,
-Visa,v.us,
-Boeing,ba.us,
-Tesla,tsla.us,
-Amprius Technologies,ampx.us,
-Chipotle,cmg.us,
-Palantir,pltr.us,
-Riot Blockchain,riot.us,
-SoFi,sofi.us,
-Broadcom,avgo.us,
-Celsius Holdings,celh.us,
-Micron,mu.us,
-JD.com,jd.us,
-Zoom Video,zm.us,
-AMD,amd.us,
-Strategy,mstr.us,
-Duolingo,duol.us,
-BigBear.ai,bbai.us,
-Novo Nordisk,nvo.us,
-Klarna,klar.us,
-Lululemon,lulu.us,
-Sunrun,run.us,
-First Solar,fslr.us,
-Centene,cnc.us,
-Vor Biopharma,vor.us,
-Applied Digital,apld.us,
-Pagaya,pgy.us,
-Cameco,ccj.us,
-General Dynamics,gd.us,
-Oracle,orcl.us,
-Arista Networks,anet.us,
-Sea,se.us,
-Texas Instruments,txn.us,
-ServiceNow,now.us,
-IBM,ibm.us,
-Dell,dell.us,
-SanDisk,sndk.us,
-MercadoLibre,meli.us,
-Applied Materials,amat.us,
-GE Vernova,gev.us,
-TSMC,tsm.us,
-Quantum BioPharma,qntm.us,
-Rockwell,rok.us,
-Marvell,mrvl.us,
-Cyngn,cyn.us,
-Backblaze,bl.us,
-Fiserv,fisv.us,
-GXO,gxo.us,
-Zscaler,zs.us,
-Credo,crdo.us,
-Anthropic,ant.us,
-SpaceX,spcx.us,
-Bassac,bass.fr,
-Swarmer,swmr.us,
+nazwa,symbol,sprawdz,branza
+PGE,pge.pl,,Energia
+Diagnostyka,dia.pl,,Zdrowie i biotech
+Nanogroup,nng.pl,,Technologia
+KGHM,kgh.pl,,Surowce i chemia
+Celon Pharma,cln.pl,,Zdrowie i biotech
+Grodno,grn.pl,,Handel i konsumpcja
+Wielton,wie.pl,,Przemysł i transport
+Grupa Azoty,att.pl,,Surowce i chemia
+Orlen,pkn.pl,,Energia
+Spyrosoft,spr.pl,,Technologia
+Dino,dnp.pl,,Handel i konsumpcja
+Proacta,pac.pl,,Inne
+Kombinat Konopny,kmb.pl,,Inne
+Datawalk,dat.pl,,Technologia
+Wasko,was.pl,,Technologia
+Mabion,mab.pl,,Zdrowie i biotech
+Newag,nwg.pl,,Przemysł i transport
+Tauron,tpe.pl,,Energia
+Selvita,slv.pl,,Zdrowie i biotech
+InPost,inpt.nl,,Przemysł i transport
+Columbus,clc.pl,,Energia
+Zremb Chojnice,zre.pl,,Przemysł i transport
+Bumech,bmc.pl,,Surowce i chemia
+Answear,ans.pl,,Handel i konsumpcja
+Synthaverse,sve.pl,,Inne
+CD Projekt,cdr.pl,,Gry i media
+Lubawa,lbw.pl,,Obronność i lotnictwo
+Milisystem,mlm.pl,,Obronność i lotnictwo
+Creotech,cre.pl,,Obronność i lotnictwo
+Cyfrowy Polsat,cps.pl,,Gry i media
+Creotech Quantum,crq.pl,,Technologia
+Syn2bio,s2b.pl,,Zdrowie i biotech
+Atende,ate.pl,,Technologia
+Mostostal Zabrze,mzb.pl,,Budownictwo i nieruchomości
+Voxel,vox.pl,,Zdrowie i biotech
+Synektik,snt.pl,,Zdrowie i biotech
+Big Cheese Studio,bcs.pl,,Gry i media
+Toya,toy.pl,,Handel i konsumpcja
+Scanway,scw.pl,,Obronność i lotnictwo
+Niewiadów Polska Grupa Militarna,gns.pl,,Obronność i lotnictwo
+LPP,lpp.pl,,Handel i konsumpcja
+Torpol,tor.pl,,Budownictwo i nieruchomości
+XTPL,xtp.pl,,Technologia
+Text,txt.pl,?,Technologia
+Budimex,bdx.pl,,Budownictwo i nieruchomości
+Modivo,mdv.pl,,Handel i konsumpcja
+MultiQure,pur.pl,,Zdrowie i biotech
+Archicom,arh.pl,,Budownictwo i nieruchomości
+Allegro,ale.pl,,Handel i konsumpcja
+Pepco,pco.pl,,Handel i konsumpcja
+AB,abe.pl,,Technologia
+Excellence,exc.pl,,Inne
+Cognor,cgn.pl,,Surowce i chemia
+Cyber_Folks,cbf.pl,,Technologia
+GPW,gpw.pl,,Finanse
+Rainbow,rbw.pl,,Handel i konsumpcja
+Asseco,acp.pl,,Technologia
+Amica,amc.pl,,Handel i konsumpcja
+Benefit Systems,bft.pl,,Handel i konsumpcja
+Mostostal Warszawa,pxm.pl,,Budownictwo i nieruchomości
+Mirbud,mrb.pl,,Budownictwo i nieruchomości
+PZU,pzu.pl,,Finanse
+NTT System,ntt.pl,,Technologia
+XTB,xtb.pl,,Finanse
+One More Level,oml.pl,,Gry i media
+Asbis,asb.pl,,Technologia
+Digital Network,dig.pl,,Technologia
+Rheinmetall,rhm.de,,Obronność i lotnictwo
+Avio,avio.it,,Obronność i lotnictwo
+Airbus,air.fr,,Obronność i lotnictwo
+Saab,saabb.se,,Obronność i lotnictwo
+EPAM Systems,epam.us,,Technologia
+Nebius,nbis.us,,Technologia
+908 Devices,mass.us,,Zdrowie i biotech
+Knightscope,kscp.us,,Technologia
+Innodata,inod.us,,Technologia
+Nvidia,nvda.us,,Półprzewodniki
+iBio,ibio.us,,Zdrowie i biotech
+ALX Oncology,alxo.us,,Zdrowie i biotech
+Biomea Fusion,bmea.us,,Zdrowie i biotech
+Bridger Aerospace,baer.us,,Obronność i lotnictwo
+Certara,cert.us,,Zdrowie i biotech
+Moderna,mrna.us,,Zdrowie i biotech
+Accenture,acn.us,,Technologia
+Take-Two Interactive,ttwo.us,,Gry i media
+SharpLink,sbet.us,,Krypto
+Tron,srm.us,,Krypto
+Amazon,amzn.us,,Handel i konsumpcja
+Apple,aapl.us,,Technologia
+Meta,meta.us,,Technologia
+Alphabet,googl.us,,Technologia
+Alibaba,baba.us,,Handel i konsumpcja
+Intel,intc.us,,Półprzewodniki
+Microsoft,msft.us,,Technologia
+Visa,v.us,,Finanse
+Boeing,ba.us,,Obronność i lotnictwo
+Tesla,tsla.us,,Przemysł i transport
+Amprius Technologies,ampx.us,,Energia
+Chipotle,cmg.us,,Handel i konsumpcja
+Palantir,pltr.us,,Technologia
+Riot Blockchain,riot.us,,Krypto
+SoFi,sofi.us,,Finanse
+Broadcom,avgo.us,,Półprzewodniki
+Celsius Holdings,celh.us,,Handel i konsumpcja
+Micron,mu.us,,Półprzewodniki
+JD.com,jd.us,,Handel i konsumpcja
+Zoom Video,zm.us,,Technologia
+AMD,amd.us,,Półprzewodniki
+Strategy,mstr.us,,Krypto
+Duolingo,duol.us,,Technologia
+BigBear.ai,bbai.us,,Technologia
+Novo Nordisk,nvo.us,,Zdrowie i biotech
+Klarna,klar.us,,Finanse
+Lululemon,lulu.us,,Handel i konsumpcja
+Sunrun,run.us,,Energia
+First Solar,fslr.us,,Energia
+Centene,cnc.us,,Zdrowie i biotech
+Vor Biopharma,vor.us,,Zdrowie i biotech
+Applied Digital,apld.us,,Technologia
+Pagaya,pgy.us,,Finanse
+Cameco,ccj.us,,Energia
+General Dynamics,gd.us,,Obronność i lotnictwo
+Oracle,orcl.us,,Technologia
+Arista Networks,anet.us,,Technologia
+Sea,se.us,,Technologia
+Texas Instruments,txn.us,,Półprzewodniki
+ServiceNow,now.us,,Technologia
+IBM,ibm.us,,Technologia
+Dell,dell.us,,Technologia
+SanDisk,sndk.us,,Półprzewodniki
+MercadoLibre,meli.us,,Handel i konsumpcja
+Applied Materials,amat.us,,Półprzewodniki
+GE Vernova,gev.us,,Energia
+TSMC,tsm.us,,Półprzewodniki
+Quantum BioPharma,qntm.us,,Zdrowie i biotech
+Rockwell,rok.us,,Przemysł i transport
+Marvell,mrvl.us,,Półprzewodniki
+Cyngn,cyn.us,,Technologia
+Backblaze,bl.us,,Technologia
+Fiserv,fisv.us,,Finanse
+GXO,gxo.us,,Przemysł i transport
+Zscaler,zs.us,,Technologia
+Credo,crdo.us,,Półprzewodniki
+Anthropic,ant.us,,Technologia
+SpaceX,spcx.us,,Obronność i lotnictwo
+Bassac,bass.fr,,Budownictwo i nieruchomości
+Swarmer,swmr.us,,Inne
