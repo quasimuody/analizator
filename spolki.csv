@@ -1,36 +1,36 @@
 nazwa,symbol,sprawdz
 PGE,pge.pl,
 Diagnostyka,dia.pl,
-Nanogroup,nng.pl,?
+Nanogroup,nng.pl,
 KGHM,kgh.pl,
 Celon Pharma,cln.pl,
-Grodno,grd.pl,?
+Grodno,grn.pl,
 Wielton,wie.pl,
 Grupa Azoty,att.pl,
 Orlen,pkn.pl,
 Spyrosoft,spr.pl,
 Dino,dnp.pl,
-Proacta,pct.pl,?
-Kombinat Konopny,kok.pl,?
+Proacta,pac.pl,
+Kombinat Konopny,kmb.pl,
 Datawalk,dat.pl,
-Wasko,wsk.pl,?
+Wasko,was.pl,
 Mabion,mab.pl,
 Newag,nwg.pl,
 Tauron,tpe.pl,
 Selvita,slv.pl,
-InPost,inpst.nl,?
-Columbus,clc.pl,?
+InPost,inpt.nl,
+Columbus,clc.pl,
 Zremb Chojnice,zre.pl,
 Bumech,bmc.pl,
 Answear,ans.pl,
-Synthaverse,syn.pl,?
+Synthaverse,sve.pl,
 CD Projekt,cdr.pl,
 Lubawa,lbw.pl,
-Milisystem,mls.pl,?
+Milisystem,mlm.pl,
 Creotech,cre.pl,
 Cyfrowy Polsat,cps.pl,
-Creotech Quantum,cqt.pl,?
-Syn2bio,s2b.pl,?
+Creotech Quantum,crq.pl,
+Syn2bio,s2b.pl,
 Atende,ate.pl,
 Mostostal Zabrze,mzb.pl,
 Voxel,vox.pl,
@@ -38,19 +38,19 @@ Synektik,snt.pl,
 Big Cheese Studio,bcs.pl,
 Toya,toy.pl,
 Scanway,scw.pl,
-Niewiadów Polska Grupa Militarna,npg.pl,?
+Niewiadów Polska Grupa Militarna,gns.pl,
 LPP,lpp.pl,
 Torpol,tor.pl,
 XTPL,xtp.pl,
 Text,txt.pl,?
 Budimex,bdx.pl,
 Modivo,mdv.pl,
-MultiQure,mqe.pl,?
+MultiQure,pur.pl,
 Archicom,arh.pl,
 Allegro,ale.pl,
 Pepco,pco.pl,
 AB,abe.pl,
-Excellence,exc.pl,?
+Excellence,exc.pl,
 Cognor,cgn.pl,
 Cyber_Folks,cbf.pl,
 GPW,gpw.pl,
@@ -58,18 +58,18 @@ Rainbow,rbw.pl,
 Asseco,acp.pl,
 Amica,amc.pl,
 Benefit Systems,bft.pl,
-Mostostal Warszawa,mos.pl,?
+Mostostal Warszawa,pxm.pl,
 Mirbud,mrb.pl,
 PZU,pzu.pl,
 NTT System,ntt.pl,
 XTB,xtb.pl,
 One More Level,oml.pl,
 Asbis,asb.pl,
-Digital Network,dgn.pl,?
+Digital Network,dig.pl,
 Rheinmetall,rhm.de,
-Avio,avio.it,?
-Airbus,air.fr,?
-Saab,saab-b.se,?
+Avio,avio.it,
+Airbus,air.fr,
+Saab,saabb.se,
 EPAM Systems,epam.us,
 Nebius,nbis.us,
 908 Devices,mass.us,
@@ -84,8 +84,8 @@ Certara,cert.us,
 Moderna,mrna.us,
 Accenture,acn.us,
 Take-Two Interactive,ttwo.us,
-SharpLink,sbet.us,?
-Tron,tron.us,?
+SharpLink,sbet.us,
+Tron,srm.us,
 Amazon,amzn.us,
 Apple,aapl.us,
 Meta,meta.us,
@@ -116,7 +116,7 @@ Lululemon,lulu.us,
 Sunrun,run.us,
 First Solar,fslr.us,
 Centene,cnc.us,
-Vor Biopharma,vor.us,?
+Vor Biopharma,vor.us,
 Applied Digital,apld.us,
 Pagaya,pgy.us,
 Cameco,ccj.us,
@@ -133,16 +133,16 @@ MercadoLibre,meli.us,
 Applied Materials,amat.us,
 GE Vernova,gev.us,
 TSMC,tsm.us,
-Quantum BioPharma,qntm.us,?
+Quantum BioPharma,qntm.us,
 Rockwell,rok.us,
 Marvell,mrvl.us,
 Cyngn,cyn.us,
 Backblaze,bl.us,
-Fiserv,fisv.us,?
+Fiserv,fisv.us,
 GXO,gxo.us,
 Zscaler,zs.us,
 Credo,crdo.us,
-Anthropic,,brak
-SpaceX,,brak
-Bassac,,brak
-Swarmer,,brak
+Anthropic,ant.us,
+SpaceX,spcx.us,
+Bassac,bass.fr,
+Swarmer,swmr.us,
