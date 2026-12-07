@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analizator techniczny</title>
+<style>
+:root{--bg:#f6f7f5;--fg:#1c2421;--mut:#64706a;--card:#fff;--line:#dde2de;--up:#1b7f4b;--down:#b3402f;--flat:#8a7a2c}
+@media(prefers-color-scheme:dark){:root{--bg:#121816;--fg:#e8ede9;--mut:#93a09a;--card:#1a2220;--line:#2a3532;--up:#4cc58a;--down:#ee7d6b;--flat:#d2bf63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding:max(12px,env(safe-area-inset-top)) 12px 40px}
+main{max-width:640px;margin:auto}h1{font-size:1.4rem;margin:.6em 0 .1em}
+.note{color:var(--mut);font-size:.85rem;margin:0 0 .8em}
+input{width:100%;padding:.7em .9em;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;margin-bottom:.6em}
+.f{display:flex;gap:6px;margin-bottom:.8em;flex-wrap:wrap}
+.f button{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:.4em .8em;border-radius:99px;font:inherit;font-size:.85rem}
+.f button.on{background:var(--fg);color:var(--bg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:6px}
+summary{display:flex;justify-content:space-between;gap:8px;padding:.7em .9em;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.n{font-weight:600}.s{color:var(--mut);font-size:.8rem}
+.v{font-weight:600;white-space:nowrap}.wzrost{color:var(--up)}.spadek{color:var(--down)}.neutralnie{color:var(--flat)}
+.body{padding:0 .9em .8em;font-size:.92rem}
+:focus-visible{outline:2px solid var(--up);outline-offset:2px}
+</style></head><body><main>
+<h1>Analizator techniczny</h1>
+<p class="note" id="up">Ładowanie…</p>
+<p class="note">Materiał edukacyjny, nie doradztwo inwestycyjne. Wskaźniki opisują przeszłość i niczego nie gwarantują.</p>
+<input id="q" type="search" placeholder="Szukaj spółki" aria-label="Szukaj spółki">
+<div class="f" id="f"></div><div id="l"></div></main>
+<script>
+let D=[],flt="wszystko";const L=document.getElementById("l");
+const E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function draw(){const q=document.getElementById("q").value.toLowerCase();
+L.innerHTML=D.filter(s=>s.nazwa.toLowerCase().includes(q)&&(flt=="wszystko"||s.scenariusz==flt||(flt=="odbicia"&&s.odbicie!=null)||(flt=="braki"&&s.blad)))
+.map(s=>s.blad?`<details><summary><span><span class="n">${E(s.nazwa)}</span><br><span class="s">${E(s.symbol||"brak symbolu")}</span></span><span class="s">brak danych</span></summary><div class="body">${E(s.blad)}. Sprawdź symbol w pliku spolki.csv.</div></details>`
+:`<details><summary><span><span class="n">${E(s.nazwa)}</span><br><span class="s">${s.cena} (${s.zmiana>0?"+":""}${s.zmiana}%)${s.sprawdz?" · sprawdź symbol":""}</span></span><span class="v ${s.scenariusz}">${s.scenariusz}${s.odbicie!=null?" · odbicie":""}</span></summary><div class="body">${E(s.opis)}<br><span class="s">Dane z ${s.data}, wynik ${s.pkt}</span></div></details>`).join("")||"<p class='note'>Brak wyników.</p>"}
+["wszystko","wzrost","spadek","neutralnie","odbicia","braki"].forEach(k=>{const b=document.createElement("button");b.textContent=k;b.onclick=()=>{flt=k;[...f.children].forEach(x=>x.classList.toggle("on",x==b));draw()};if(k==flt)b.className="on";f.append(b)});
+document.getElementById("q").oninput=draw;
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j.spolki;up.textContent="Ostatnia aktualizacja: "+j.aktualizacja;draw()}).catch(()=>up.textContent="Brak pliku data.json. Uruchom najpierw workflow na GitHubie.");
+</script></body></html>
