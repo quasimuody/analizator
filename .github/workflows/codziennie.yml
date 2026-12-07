@@ -8,11 +8,12 @@ permissions:
 jobs:
   analiza:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install pandas
+      - run: pip install pandas yfinance
       - run: python analyze.py
       - run: |
           git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
