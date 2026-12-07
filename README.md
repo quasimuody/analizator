@@ -1,0 +1,2 @@
+# analizator
+Analizator giełdowy
