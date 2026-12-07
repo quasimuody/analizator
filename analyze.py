@@ -2,15 +2,34 @@
 import csv, io, json, datetime, urllib.request
 import pandas as pd
 
-def pobierz(sym):
+def stooq(sym):
     url = f"https://stooq.com/q/d/l/?s={sym}&i=d"
-    raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read().decode()
+    raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=10).read().decode()
     if not raw.startswith("Date"):
-        raise ValueError("brak danych")
-    df = pd.read_csv(io.StringIO(raw), parse_dates=["Date"]).set_index("Date").tail(250)
-    if len(df) < 60:
-        raise ValueError("za mało notowań")
+        raise ValueError("Stooq bez danych")
+    return pd.read_csv(io.StringIO(raw), parse_dates=["Date"]).set_index("Date")
+
+PRZYR = {"pl": ".WA", "de": ".DE", "fr": ".PA", "it": ".MI", "se": ".ST", "nl": ".AS"}
+
+def yahoo(sym):
+    import yfinance as yf
+    baza, kraj = sym.rsplit(".", 1)
+    t = baza.upper() + PRZYR.get(kraj, "")
+    df = yf.Ticker(t).history(period="1y", auto_adjust=False)
+    if df.empty:
+        raise ValueError("Yahoo bez danych")
+    df.index = df.index.tz_localize(None).normalize()
     return df
+
+def pobierz(sym):
+    for zrodlo in (stooq, yahoo):
+        try:
+            df = zrodlo(sym).tail(250)
+            if len(df) >= 60:
+                return df
+        except Exception:
+            pass
+    raise ValueError("brak danych w Stooq i Yahoo")
 
 def rsi(c, n=14):
     d = c.diff()
@@ -55,15 +74,19 @@ def analiza(df):
     return dict(data=str(df.index[-1].date()), cena=round(float(cena), 2), zmiana=round(float(zm), 2),
                 rsi=round(float(ri), 1), pkt=pkt, scenariusz=scen, odbicie=odbicie, opis=" ".join(opis))
 
-wyniki = []
-for w in csv.DictReader(open("spolki.csv", encoding="utf-8")):
+def licz(w):
     rek = dict(nazwa=w["nazwa"], symbol=w["symbol"], sprawdz=bool(w["sprawdz"] == "?"))
     try:
         if not w["symbol"]: raise ValueError("brak publicznych notowań")
         rek.update(analiza(pobierz(w["symbol"])))
     except Exception as e:
         rek.update(blad=str(e))
-    wyniki.append(rek)
+    print(rek["nazwa"], "->", rek.get("blad", "ok"), flush=True)
+    return rek
+
+from concurrent.futures import ThreadPoolExecutor
+with ThreadPoolExecutor(max_workers=8) as pula:
+    wyniki = list(pula.map(licz, list(csv.DictReader(open("spolki.csv", encoding="utf-8")))))
 json.dump(dict(aktualizacja=datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), spolki=wyniki),
           open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(sum("blad" in r for r in wyniki), "spółek bez danych z", len(wyniki))
