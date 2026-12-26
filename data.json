@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-25 02:46 UTC",
+ "aktualizacja": "2026-12-26 02:33 UTC",
  "spolki": [
   {
    "nazwa": "PGE",
@@ -840,13 +840,13 @@
    "symbol": "air.fr",
    "sprawdz": false,
    "data": "2026-12-24",
-   "cena": NaN,
-   "zmiana": NaN,
-   "rsi": 63.2,
-   "pkt": -1,
-   "scenariusz": "neutralnie",
+   "cena": 210.2,
+   "zmiana": -0.07,
+   "rsi": 63.0,
+   "pkt": 3,
+   "scenariusz": "wzrost",
    "odbicie": null,
-   "opis": "Cena jest poniżej średniej 50-dniowej. Średnia 20 dni leży pod średniej 50 dni, co wskazuje trend spadkowy. Histogram MACD jest dodatni i maleje. RSI 63: strefa neutralna. Wolumen: 0.2× średniej z 20 sesji."
+   "opis": "Cena jest powyżej średniej 50-dniowej. Średnia 20 dni leży nad średniej 50 dni, co wskazuje trend wzrostowy. Histogram MACD jest dodatni i rośnie. RSI 63: strefa neutralna. Wolumen: 0.2× średniej z 20 sesji."
   },
   {
    "nazwa": "Saab",
@@ -1807,13 +1807,13 @@
    "symbol": "bass.fr",
    "sprawdz": false,
    "data": "2026-12-24",
-   "cena": NaN,
-   "zmiana": NaN,
+   "cena": 34.4,
+   "zmiana": 0.0,
    "rsi": 42.8,
    "pkt": -1,
    "scenariusz": "neutralnie",
    "odbicie": null,
-   "opis": "Cena jest poniżej średniej 50-dniowej. Średnia 20 dni leży pod średniej 50 dni, co wskazuje trend spadkowy. Histogram MACD jest dodatni i maleje. RSI 43: strefa neutralna. Wolumen: 0.6× średniej z 20 sesji."
+   "opis": "Cena jest poniżej średniej 50-dniowej. Średnia 20 dni leży pod średniej 50 dni, co wskazuje trend spadkowy. Histogram MACD jest dodatni i rośnie. RSI 43: strefa neutralna. Wolumen: 0.6× średniej z 20 sesji."
   },
   {
    "nazwa": "Swarmer",
